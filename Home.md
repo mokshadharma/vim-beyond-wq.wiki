@@ -6,7 +6,7 @@ Welcome to the vim-beyond-wq wiki!
 
 ## To get help:
 
-### ask #vim on Slack or [Libera chat](https://github.com/mokshadharma/vim-beyond-wq/wiki)
+### ask #vim on Slack or [Libera chat](https://libera.chat/)
 ### ask LLMs like copilot, ChatGPT, Claude, etc
 
 ## [vimgolf](https://www.vimgolf.com/)
