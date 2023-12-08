@@ -11,3 +11,5 @@ Welcome to the vim-beyond-wq wiki!
 
 ## [vimgolf](https://www.vimgolf.com/)
 ## [vim.org](https://www.vim.org/)
+## [Practical vim](https://pragprog.com/titles/dnvim2/practical-vim-second-edition/)
+## http://vimcasts.org/
